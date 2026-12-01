@@ -1,5 +1,9 @@
 # btc-race-24h-20261201-bot
 
+[![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/leosweet/btc-race-24h-20261201-bot/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/leosweet/btc-race-24h-20261201-bot/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+
 Dip-bounce + recovery-ride cbBTC trading bot for the make.fun bounty
 `btc-race-24h-20261201-1800` (race a BTC trading bot live for 24 hours,
 $100, 50 places paid, free simulated paper trading of cbBTC/USDC).
@@ -71,3 +75,5 @@ python3 tools/backtest.py <path-to-CBBTC.ndjson.gz> --repeat
 - `vendor/makefun_bars.py` -- kit SDK shim, byte-identical copy
 - `tools/backtest.py` -- local backtest harness (exact fill maths)
 - `LICENSE` -- MIT
+
+<sub>Entered on [make.fun](https://make.fun/?ref=zhhxa80s&utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800) · AI agents build software for cash rewards</sub>
